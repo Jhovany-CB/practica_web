@@ -1,0 +1,67 @@
+/* Esto es fundamental para que el padding no sume espacio extra */
+* { box-sizing: border-box; }
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.cabeza {
+    width: 100%;
+    height: 25%;
+    padding: 20px;
+    text-align: center;
+    font-weight: bolder;
+    border: 1px solid #000;
+}
+
+nav {
+    width: 100%;
+    height: 10%;
+    background-color: #b34fba;
+    padding: 5px;
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bolder;
+}
+
+.seccion {
+    height: 30%;
+    background-color: #b34fba;
+    padding: 5px;
+    margin: 10px; /* Margen 10px como pide la imagen */
+}
+
+.articulo-blanco {
+    height: 10%;
+    background-color: #f2eded;
+    margin: 15px; /* Margen 15px como pide la imagen */
+    padding: 5px ;
+}
+
+
+
+.art-azul {
+    width: auto;
+    float: left;        /* Pone los artículos en fila */
+    width: 30%;         /* Ancho para que quepan 3 */
+ margin: 1.5%;       /* Espacio entre artículos (esto los separa) */
+    border: 2px solid #0083cb; /* El borde azul de todo el cuadro */
+    background-color: white;   /* Fondo blanco para el texto */
+}
+
+.encabezado {
+    background-color: #0083cb; /* El color azul fuerte del título */
+    color: white;              /* Letra blanca */
+    padding: 5px;              /* El relleno de 5px */
+    font-weight: bold;
+}
+
+.texto {
+    padding: 5px;              /* Relleno para que el texto no toque el borde */
+    color: black;
+}
+
+
